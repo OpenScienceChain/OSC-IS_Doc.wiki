@@ -14,5 +14,4 @@ First of all, the OSC-IS network will hold only one channel in which the orderer
 
 4. Managing channel membership: The Orderer organization is responsible for managing the membership of channels in the network, including adding or removing organizations from a channel.
 
-
-
+In order for an organization to be able to submit a block to the public ledger and, the organization needs to use Peers which are an essential component of the HF Architecture. Peers allow the organizations to endorse and commit transactions. In other words, peers are responsible for executing chaincode and endorsing transactions before they are submitted to the ordering service, and validating and commiting the transactions to the ledger. 
