@@ -4,4 +4,15 @@ Figure 1
 
 In Figure 1 you can see the basic architecture diagram of the OSC-IS network that is currently implemented. This is a Hyperledger Fabric (HF) Network with only one channel. For an in deep documentation of the HF network architecture, see [HL Architecture](https://hyperledger-fabric.readthedocs.io/en/latest/network/network.html). Here we will provide a brief summary of this architecture and some of the reasons why we decided to implement this particular configuration up to this date. 
 
-First of all, the OSC-IS network will hold only one channel in which the orderer and partner organizations will participate. Therefore, only one chaincode is necessary to rule all the possible transactions to the public ledger. The organizations are represented in this diagram by the colored triangles, which are painted upon the Chaincode's Channel box, meaning that all the orgs are subject to the rules stipulated there. The orderer org is represented by the green triangle and it is easily spotted by the subscripts and suffixes "Ord". 
+First of all, the OSC-IS network will hold only one channel in which the orderer and partner organizations will participate. Therefore, only one chaincode is necessary to rule all the possible transactions to the public ledger. The organizations are represented in this diagram by the colored triangles, which are painted upon the Chaincode's Channel box, meaning that all the orgs are subject to the rules stipulated there. The orderer org is represented by the green triangle and it is easily spotted by the subscripts and suffixes "Ord". The Orderer organization is responsible for maintaining the ordering service that orders transactions and creates a block of transactions for the channel. The Orderer organization acts as a central authority for the network, and its primary role is to ensure the consistency and validity of the ledger.The Orderer organization performs the following functions:
+
+1. Maintaining the ordering service: The Orderer organization is responsible for maintaining the ordering service, which orders transactions and creates blocks of transactions for each channel.
+
+2. Delivering blocks to peers: The Orderer organization delivers blocks of transactions to the peers in the network, which then validate and commit the transactions to the ledger.
+
+3. Ensuring transaction order and consistency: The Orderer organization ensures that transactions are ordered and committed in the same order across all peers in the network. This ensures consistency and prevents double-spending and other types of fraud.
+
+4. Managing channel membership: The Orderer organization is responsible for managing the membership of channels in the network, including adding or removing organizations from a channel.
+
+
+
