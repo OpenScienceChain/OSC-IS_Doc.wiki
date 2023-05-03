@@ -45,3 +45,12 @@ Type User describes the attributes of a person using the HLfabric to perform tra
 * Groups: List of groups the user is part of.
 * Projects: List of projects the user is part of.
 * Org: Organization the user is part of. We will have a 1 to 1 relationship between UUID and Org, meaning that if a person is part of 2 or more orgs, that person will have one UUID for each org she is part of. 
+
+### Group
+
+GID: Group Identifier. GID = "OrgName.ProjectName.GroupName". It is unique for each group. A group can be a project. In that case, PID = GID = "OrgName.ProjectName.ProjectName"
+GroupName: Name of the group., Could be either 'Admin' or 'Users'. Members of the 'Admin' group generally have more privileges. There is the possibility to create more groups in a project. 
+Project: A.k.a Project identifier (PID) of the project the group belongs to. PID = "OrgName.ProjectName"
+	Org       string  `json:"Org"`       // Org name
+	Users     []User  `json:"Users"`     // Array of Users belonging to Group
+	Groups    []Group `json:"Groups"`    // Used when creating a Project. A project will hold information about groups.
