@@ -58,7 +58,7 @@ Type User describes the attributes of a person using the HLfabric to perform tra
 
 ## Namespace
 
-In the image [[https://user-images.githubusercontent.com/61252446/236016359-53bf5704-a42c-48e4-99d9-3501aa8fb4e1.png]]
+In the image [[https://user-images.githubusercontent.com/61252446/236016359-53bf5704-a42c-48e4-99d9-3501aa8fb4e1.png|alt=octocat]]
 <img src="https://user-images.githubusercontent.com/61252446/236016359-53bf5704-a42c-48e4-99d9-3501aa8fb4e1.png" width="3000"/>
 
 
