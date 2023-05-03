@@ -55,4 +55,4 @@ Type User describes the attributes of a person using the HLfabric to perform tra
 * Users: Array of Users belonging to Group
 * Groups: Used when creating a Project. A project will hold information about groups. In case a group is a project, this attribute will contain a list of groups that are part of the project. Otherwise, it is empty. 
 
-<img src="https://user-images.githubusercontent.com/61252446/236013991-c51a419c-6851-4e05-815b-85370c5b5314.png" width="500"/>
+<img src="https://user-images.githubusercontent.com/61252446/236013991-c51a419c-6851-4e05-815b-85370c5b5314.png" width="1000"/>
