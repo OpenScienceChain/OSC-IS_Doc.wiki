@@ -21,8 +21,12 @@ Data struct, a.k.a Asset, represents the data that users will submit to the ledg
 
 * OrgName: Name of the Organization owning the Data/Asset
 * ProjectName: Name of the Project that will own this data. More on Projects later in this document.
-* 
-* ContentHash: ContentHash is defined as Hash(JsonContent). See JsonContent below. Hash() is a function in this script.
+* JsonContent: Content of the Json File containing the relevant data for the research group. When a user submits data to the ledger, a JSON file is required. This JSON file contains relevant information for the group.
+* ContentHash: When the JSON file is submitted, a hash on that file is calculated. This Hash value is used as the key for storing the data in the ledger. 
+* Comment: Just a small comment users use to identify/characterize their submission.
+* APIUserID:  An email address would be the most common form of this attribute. Generally, it's provided by the Orgs portal/API or OSC-IS portal/API.
+* UUID: The Unique Identifier of the User that subscribed the data struct to the blockchain in the 1st place.
+* Date: Date data is submitted/modified.
 
 ### Schema
 
