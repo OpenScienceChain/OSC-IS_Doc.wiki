@@ -58,7 +58,7 @@ Type User describes the attributes of a person using the HLfabric to perform tra
 
 ## Namespace
 
-In the image [[https://user-images.githubusercontent.com/61252446/236016359-53bf5704-a42c-48e4-99d9-3501aa8fb4e1.png|alt=octocat]]
+In the next figure, we explain the namespace used to reference every entity/Struct/Class in the chaincode. We use an example organization that in this case we will call "CaseWestrnU", referencing the Case Western University. This organization will be composed of one or more projects. A project is a team or a set of people within the organization that carries out a specific research work. For example, let's say that the Nanomagnetism research group of Professor X of the Case Western University wants to participate in the OSC-IS network to keep their data provenance safe. In that case, Professor X and her colleagues may subscribe their research group as a project to the OSC-IS network. The project is part of the Case Western University organization. The project will have 2 Groups
 <img src="https://user-images.githubusercontent.com/61252446/236016359-53bf5704-a42c-48e4-99d9-3501aa8fb4e1.png" width="3000"/>
 
 
