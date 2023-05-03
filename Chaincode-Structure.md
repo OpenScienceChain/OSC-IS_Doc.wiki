@@ -66,4 +66,8 @@ The figure below should summarize the namespace for a general case:
 <img src="https://user-images.githubusercontent.com/61252446/236016359-53bf5704-a42c-48e4-99d9-3501aa8fb4e1.png" width="3000"/>
 
 
+## Projects as Groups
 
+If you're a developer of the current project, you need to be aware of this subtle technicality. Projects in the chaincode are created using the Groups struct. Inside the chaincode, a Project is, in essence, a Group that will host at least 2 different groups, namely: Admins and Users.  
+
+For practical purposes, you can think of a project as a different entity in the network, but you should keep the above technicality in mind in case you want to do development work on the chaincode. 
