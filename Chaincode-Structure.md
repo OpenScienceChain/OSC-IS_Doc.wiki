@@ -37,3 +37,11 @@ Type Schema describes the data struct used to validate the content of Json Files
 * Project: Name of the Project that will own this data.
 
 ### User
+
+Type User describes the attributes of a person using the HLfabric to perform transactions. This data struct will also go to the respective org's PDC, not the public ledger. It's attributes are:
+
+* UUID: Unique user identifier. This will uniquely identify a user in the organization.
+* APIUserId: Same as explained in Data Struct. 
+* Groups: List of groups the user is part of.
+* Projects: List of projects the user is part of.
+* Org: Organization the user is part of. We will have a 1 to 1 relationship between UUID and Org, meaning that if a person is part of 2 or more orgs, that person will have one UUID for each org she is part of. 
