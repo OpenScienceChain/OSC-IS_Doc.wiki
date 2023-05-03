@@ -1,3 +1,5 @@
+# OSC-IS Chaincode
+
 In Hyperledger Fabric, a chaincode is a program that implements the business logic of an application on the blockchain. The role and purpose of the chaincode in a channel is to define and enforce the rules and policies for the transactions within the channel.
 
 Some of the main functions that a chaincode provides are:
@@ -8,6 +10,9 @@ Some of the main functions that a chaincode provides are:
 4. Ensure transaction confidentiality: Chaincode ensures the confidentiality of the transactions by encrypting the data and providing access control mechanisms to prevent unauthorized access.
 5. Enable versioning and upgradability: Chaincode enables versioning and upgradability of the application logic, which allows for updates and improvements to be made without disrupting the existing transactions on the channel.
 
-While a chaincode is not strictly an object-oriented program with classes, you can define a data struct within the chaincode that can be used to represent a data structure and operate on it within the functions of the chaincode. We will handle these data structs as if they were classes in the classical object-oriented sense, though these data structs don't incorporate functions as a class normally would do. 
+While a chaincode is not strictly an object-oriented program with classes, you can define a data struct within the chaincode that can be used to represent a data structure and operate on it within the functions of the chaincode. In OSC-IC, we will handle these data structs as if they were classes in the classical object-oriented sense, though these data structs don't incorporate functions as a class normally would do. 
 
-The main entities or data structs that our OSC-IS chaincode will handle are: 
+The main entities or data structs that our OSC-IS chaincode will handle are: Data, Schema, User, and Group.
+
+## Chaincode Data Structs
+### Data
