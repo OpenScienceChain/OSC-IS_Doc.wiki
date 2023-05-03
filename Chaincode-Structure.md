@@ -30,4 +30,10 @@ Data struct, a.k.a Asset, represents the data that users will submit to the ledg
 
 ### Schema
 
-Represents the correct data format 
+Type Schema describes the data struct used to validate the content of Json Files when a user tries to submit new data to the ledger. Schema Data structs are submitted to the org's Private Data Collection (PDC), not to the Ledger. We will discuss on PDCs later. Its attributes are:
+
+* JsonSchemaContent: Content of the JSON file that contains the schema against which incoming data needs to be validated. 
+* SchemaId: String that uniquely identifies a Schema. 
+* Project: Name of the Project that will own this data.
+
+### User
