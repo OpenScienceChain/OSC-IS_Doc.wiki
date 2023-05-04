@@ -11,5 +11,11 @@
 ||* The chaincode should verify that the project already exists. If a project doesn't exist, the chaincode should throw an error saying this. The chaincode should get the Project from the PDC using the ProjectName argument.|
 ||* The chaincode should verify that the group with the Group Id "OrgName"."ProjectName"."GroupName" doesn't exist. "ProjectName" and "GroupName" are the values of the arguments in the transientMap. In the example above, those values would be: NanomagnetismProject and Admin. If that group already exists, the chaincode should throw an error.| 
 ||* Then, the chaincode should create a group Struct with the following attributes:|
-||1. GID: GID, where GID (Group Identity) is: "OrgName"."ProjectName"."GroupName", where OrgName is the name of the organization and the chaincode should be able to get this name easily.
-2. GroupName: GroupName|
+||1. GID: GID, where GID (Group Identity) is: "OrgName"."ProjectName"."GroupName", where OrgName is the name of the organization and the chaincode should be able to get this name easily.|
+||2. GroupName: GroupName|
+||3. Project: PID, where PID is: "OrgName"."ProjectName"|
+||4. Users: []User{}, is an empty Users array|
+||5. Org: OrgName|
+||6. Groups: []Group{}, an empty Groups array.|
+||* Once the GROUP is created, the GROUP needs to be stored in the PDC of the Organization with the correct namespace so that it is unique in the network.|
+||* Then, the chaincoide should get the Project using the PID: "OrgName"."ProjectName". If it can't get the project, it should throw an error. Then, it should add the new group to the Project and after that, the updated project should be updated to the PDC. The group is added as an element of the array Groups in the Project struct. The group will be added as a Group struct. We won't add the name of the project to this array.|
