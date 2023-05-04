@@ -17,3 +17,4 @@
 ||3. Groups: [GID], a list containing the id of the initial Group of the new user. In this case, GID: "OrgName"."Project"."Group". In the example above, let's say the name of the organization is UCSD; then GID: UCSD.Nanomagnetism.Admin|
 ||4. Projects: [PID], a list containing the id of the initial Project of the new user. In this case, PID: "OrgName"."Project". In the example above, let's say the name of the organization is UCSD; then PID: UCSD.Nanomagnetism. This configuration may allow a user to belong to different projects and groups within the organization.|
 ||5. Org: Organization Name. In the example above, Org: UCSD.|
+||This user struct then is submitted to the PDC of the Organization. The key id used to submit the user is its UUID.|
