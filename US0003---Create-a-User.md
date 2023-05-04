@@ -14,6 +14,6 @@
 ||* Then, the chaincode creates a new User struct with the following attributes:|
 ||1. UUID: UUID, As calculated previously.
 ||2. APIUserId: APIUserId, provided in transientMap|
-||3. Groups: []string{GID}, a list containing the id of the initial Group of the new user. In this case, GID: "OrgName"."Project"."Group". In the example above, let's say the name of the organization is UCSD; then GID: UCSD.Nanomagnetism.Admin|
-||4. Projects: []string{PID} a list containing the id of the initial Project of the new user. In this case, PID: "OrgName"."Project". In the example above, let's say the name of the organization is UCSD; then PID: UCSD.Nanomagnetism. This configuration may allow a user to belong to different projects and groups within the organization.|
+||3. Groups: [GID], a list containing the id of the initial Group of the new user. In this case, GID: "OrgName"."Project"."Group". In the example above, let's say the name of the organization is UCSD; then GID: UCSD.Nanomagnetism.Admin|
+||4. Projects: [PID], a list containing the id of the initial Project of the new user. In this case, PID: "OrgName"."Project". In the example above, let's say the name of the organization is UCSD; then PID: UCSD.Nanomagnetism. This configuration may allow a user to belong to different projects and groups within the organization.|
 ||5. Org: Organization Name. In the example above, Org: UCSD.|
