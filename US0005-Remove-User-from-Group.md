@@ -10,6 +10,6 @@
 |5. |* The PI needs to pass as arguments the following: Group Id (GID = OrgName.ProjectName.Group.Name)and APIUserID. The incoming transient map must have the form: {"GID": "UCSD.Nanomagnetism.Admin", "APIUserID": "[pepitoPerezPeralta@ucsd.edu](mailto:pepitoPerezPeralta@ucsd.edu)"}.|
 |6. |* The cc needs to verify that the user already exists. If the user doesn't exist yet, it should show an error stating that.|
 |7. |* The cc needs to verify that the group also exists. If the group doesn't exist, the cc must show an error.|
-|8. |* The cc needs to verify if the group in the arguments list already has the user. If the group doesn't have the user, the cc should show a message stating that the user was removed from the group, and the program should continue.|
-|9. |* The cc needs to verify if the user has the GID in its Group list attribute. If the group's id is not in that list, the cc|
-|8. |* |
+|8. |* The cc needs to verify if the group in the arguments list already has the user. If the group doesn't have the user, the cc should show a message stating that the user was already removed from the group, and the program should continue.|
+|9. |* The cc needs to verify if the user has the GID in its Group list attribute. If the group's id is not in that list, the cc should show a message stating that the group was already removed from the user's group list, and the program should continue executing.|
+|10. |* |
