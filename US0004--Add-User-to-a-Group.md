@@ -7,3 +7,8 @@
 ||* Then, the chaincode needs to verify that the peer the PI is using matches the user's organization.|
 ||* The PI needs to use a "TransientMap" to pass arguments to this functionality.|
 ||* The PI needs to pass as arguments the following: Group Id (GID = OrgName.ProjectName.Group.Name)and APIUserID. The incoming transient map must have the form: {\"GID\": \"UCSD.Nanomagnetism.Admin\", \"APIUserID\": \"pepitoPerezPeralta@ucsd.edu\"}.|
+||* The cc needs to verify that the user already exists. If the user doesn't exist yet, it should show an error stating that.|
+||* The cc needs to verify if the group in the arguments list already has the user. If the group already has the user, the cc should show an error stating that.|
+||* The group will update its User list, by adding the User struct associated with the argument APIUserID. The Group structure is updated in the PDC.|
+||* The User will update its Group list, by adding the GID passed as argument. The User structure is updated in the PDC.|
+|||
