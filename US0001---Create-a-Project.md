@@ -15,3 +15,4 @@
 ||4. Users: Empty Users array|
 ||5. Groups: Empty Groups array|
 ||6. Org: OrgName. Orgname needs to be obtained inside this fucntion.|
+||* Once the project is created, the project needs to be stored in the PDC of the Organization with the correct namespace so that it is unique in the network. |
