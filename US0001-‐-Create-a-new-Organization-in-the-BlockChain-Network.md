@@ -8,7 +8,10 @@
 |3. |* If the APIUserID provided is associated with an active certificate in the Fabric CA db, it means that the PI is a participant in the network. Continue with requirement # 5. |
 |4. |* If the APIUserID provided is not associated with an active certificate in the Fabric CA db, it means that the PI is not yet a participant in the network. The managers then reply to the PI asking if she wishes to subscribe to the network and create a new user for her, or reactivate her certificate, depending on the user case. If she replies yes, the manager generates the cryptographic material for a new User and submits a transaction in the network to create a new User associated with the APIUserID provided initially, and a Unique user identifier. |
 |5. | * Once it is confirmed that the user exists in the network, the manager creates the cryptographic material for the new org using Fabric CA: Org's MSP and peers' certificates. Then, the manager associates the User certificates with the Admin role in the new org.  |
-|6. | * Then, the manager submits a tx using the ordering node to create the new Org in the blockchain. The manager also submits a transaction to create a group within the org called 'Admins' group, and adds the ID of the PI to said group. |
+|6. | * Then, the manager submits a tx using the ordering node to create the new Org in the blockchain. The manager also submits a transaction to create a group within the org called 'Admins' group and adds the ID of the PI to said group. |
+|7. |* The manager will use an App/Service that will carry out all these checks, the creation of cryptographic material, and tx submissions, given each requirement described above. The app/service will take as input the certificates of the manager to access the Fabric-CA and the ordering node. It will also use the APIUserID, and a flag that states whether or not the certificates for a new user should be created in case these certificates don't exist yet. It should also take the name of the new org/project as parameter.|
+|8. | * The app/Service should return an error message in case the OrgName already exists in the network, and should ask the manager to provide a new Org/Project name.|
+|9. |* A PI might be part of different projects/Org. For this reason, the app/service shouldn't raise a flag in case the PI already belongs to a different Project/Org.|
 
 
  
