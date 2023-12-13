@@ -1,7 +1,7 @@
 | US Identifier | US0002 |
 | ------------- | ------------- |
-| Name  | Create a User  |
-| Description  | As a PI of a research group, I would like to create users in the Organization, so that they can start performing transactions and reading data from the PDC and the Ledger. |
+| Name  | Create a User in the Blockchain network |
+| Description  | As a PI of a research group, I would like to create a request to subscribe a new user in the Organization/Project, so that they can start performing transactions and reading data from the PDC and the Public Ledger. |
 |Aceptance Criteria||
 |1. |* The PI or the person who will submit the creation of the User needs to have a special certificate. This certificate is provided by the Stewards of the OSC-IS network.|
 |2. |* The chaincode needs to verify that the peer the PI is using matches the user's organization.|
