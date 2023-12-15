@@ -1,4 +1,4 @@
-| US Identifier | US0002 |
+| US Identifier | USMgr0002 |
 | ------------- | ------------- |
 | Name  | Create a Group |
 | Description  | As a PI of a research group, I want to be able to create or initialize a Group within a project so my group and I can start submitting data to the ledger  |
