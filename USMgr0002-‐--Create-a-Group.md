@@ -1,11 +1,15 @@
 | US Identifier | USMgr0002 |
 | ------------- | ------------- |
-| Name  | Create a Group - Manager|
-| Description  | As a PI of a research group or as a Manager of the blockchain Network, I want to be able to create or initialize a Group within a project so that there is a differentiation of the type of users within said project and their privileges.|
+| Name  | Create a Group |
+| Description  | As a Manager of the blockchain Network, I want to be able to create or initialize a Group within a project so that there is a differentiation of the type of users within said project and their privileges.|
 | Acceptance Criteria | |
-|1. |* When an Org/Project is created by a Manager, 2 groups need to be created 1st within said project: 'Admins' and 'Users'.|
-|2. |* A group is created by submitting a tx to the bc network. That tx can be submitted by either the Managers of the netwk or a member of the 'Admins' group. When a new Project is created, and the 2 initials groups are created, the PI who requested the creation of the Project is added to both. Hence, said PI can also create other groups in his own project.|
-
+|1. |* |
+|2. |* A group is created by submitting a tx to the bc network.|
+|2. |* The manager needs to pass as parameters a Unique Identifier for the group (UUID), and a human-readable group name.|
+|3. |* The groups are Data structs within the chaincode logic, not identities in the network.|
+|4. |* The information of the groups is only stored in the PDC of each org, not in the public ledger.|
+|5. |* When the manager submits the tx, the chaincode needs to check that the UUID for the group doesn't exist already in the org's PDC. If it does, an error message should be shown stating that said UUID is already in use.|
+|6. |* The chaincode needs to check also that the GroupName is not in use in the PDC. If it does, an error message should be shown stating that said GroupName is already in use.|
 |2. |* The chaincode needs to verify that the peer the user is using matches the user's organization.|
 |3. |* When the PI invokes this functionality, the chaincode should look for her certificate. If said certificate doesn't exist, the PI can't create any project. If the certificate exists, it should have an attribute called "OU", with the "admin" value. If that is the case, the user can continue with the creation of the project. If not, an error message should be shown saying that the user doesn't have enough privileges.|
 |4. |* The user needs to use a "TransientMap" to pass arguments to this functionality.|
