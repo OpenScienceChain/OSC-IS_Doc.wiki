@@ -1,4 +1,4 @@
-| US Identifier | USMgr0002 |
+| US Identifier | USAdmin0001 |
 | ------------- | ------------- |
 | Name  | Create a Group |
 | Description  | As a Manager of the blockchain Network, I want to be able to create or initialize a Group within a project so that there is a differentiation of the type of users within said project and their privileges.|
