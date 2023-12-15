@@ -1,9 +1,11 @@
 | US Identifier | USMgr0002 |
 | ------------- | ------------- |
-| Name  | Create a Group |
-| Description  | As a PI of a research group, I want to be able to create or initialize a Group within a project so my group and I can start submitting data to the ledger  |
+| Name  | Create a Group - Manager|
+| Description  | As a PI of a research group or as a Manager of the blockchain Network, I want to be able to create or initialize a Group within a project so that there is a differentiation of the type of users within said project and their privileges.|
 | Acceptance Criteria | |
-|1. |* The PI or the person who will submit the creation of the Group to the Project needs to have a special certificate. This certificate is provided by the Stewards of the OSC-IS network.  |
+|1. |* When an Org/Project is created by a Manager, 2 groups need to be created 1st within said project: 'Admins' and 'Users'.|
+|2. |* A group is created by submitting a tx to the bc network. That tx can be submitted by either the Managers of the netwk or a member of the 'Admins' group. When a new Project is created, and the 2 initials groups are created, the PI who requested the creation of the Project is added to both. Hence, said PI can also create other groups in his own project.|
+
 |2. |* The chaincode needs to verify that the peer the user is using matches the user's organization.|
 |3. |* When the PI invokes this functionality, the chaincode should look for her certificate. If said certificate doesn't exist, the PI can't create any project. If the certificate exists, it should have an attribute called "OU", with the "admin" value. If that is the case, the user can continue with the creation of the project. If not, an error message should be shown saying that the user doesn't have enough privileges.|
 |4. |* The user needs to use a "TransientMap" to pass arguments to this functionality.|
