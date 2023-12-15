@@ -3,8 +3,11 @@
 | Name  | Create a Group |
 | Description  | As a PI or a member of the Admins group of a project in the blockchain Network, I want to be able to create or initialize a Group within a project so that there is a differentiation of the type of users in that project and their privileges.|
 | Acceptance Criteria | |
-|1. |* A group is created by submitting a tx to the bc network.|
-|2. |* The PI or Admin needs to pass as parameters a Unique Identifier for the group (UUID), and a human-readable group name. If one of them is missing, the chaincode should throw an error.|
+|1.| * A PI or an admin of a project logs on the BC Network. In the home page, there needs to be a button that says 'Create a new group for your org'.|
+|2. |* When the user clicks on that button, 2 text fields need to be shown. The 1st asks for the new group Name, and the second asks for a Unique identifier of the group. The group name should be a single word that only takes alphanumeric characters. No special characters or spaces are allowed. If the group name doesn't comply with this, an error message should be shown, and the group won't be created.|
+|3. |* The UUID for the group should also only take alphanumeric characters. No special characters or spaces are allowed. If the group UUID doesn't comply with this, an error message should be shown, and the group won't be created.|
+|4. | * Both the group name and the UUID can't have more than 50 characters. Also, if one of these is missing, an error should be shown stating that both of these are required. |
+|1. |* There is a 'Submit' button that activates once the previous fields are correctly filled. When the user hits submit, a functionality in the chaincode is invoked to start the submission of the transaction for the creation of the new group in the project. |
 |3. |* The groups are Data structs within the chaincode logic, not identities in the network like peers or orgs.|
 |4. |* The information of the groups is only stored in the PDC of each org, not in the public ledger. For this reason, only members of the Org/Project can create groups in that project. Therefore, the chaincode needs to verify that the peer the user is using to submit this transaction matches the user's organization.|
 |5. |* Only 2 kinds of users can create a group within a Project/Org: Either the members of an already created 'Admins' group or a user who has a special certificate ID.|
