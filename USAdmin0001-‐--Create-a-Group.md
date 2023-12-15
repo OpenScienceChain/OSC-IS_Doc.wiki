@@ -16,3 +16,4 @@
 |8. |* The chaincode then needs to check that the UUID for the group doesn't exist already in the org's PDC. If it does, an error message should be shown stating that said UUID is already in use.|
 |9. |* The chaincode needs to check also that the GroupName is not in use in the PDC. If it does, an error message should be shown stating that said GroupName is already in use.|
 |10. | * For a single group, 2 entries are stored in the PDC. The 1st entry is the new Group information associated with a UUID key, and the second entry in the PDC is the UUID of the new group associated with the group name key.  Both the UUID key and the group name key are created based on the parameters passed by the user, at the moment of creating the new group.|
+||* If the group is correctly created, a success message is shown to the user. If an error occurs during the process, it should be informed to the user.|
