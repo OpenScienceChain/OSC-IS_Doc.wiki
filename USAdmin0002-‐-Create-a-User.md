@@ -1,13 +1,12 @@
 | US Identifier | USAdmin0002 |
 | ------------- | ------------- |
-| Name  | Create a Group |
-| Description  | As a PI or a member of the Admins group of a project in the blockchain Network, I want to be able to create or initialize a Group within a project so that there is a differentiation of the type of users in that project and their privileges.|
+| Name  | Create a User |
+| Description  | As a PI or a member of the Admins group of a project in the blockchain Network, I want to be able to create a User within a project so that this user can submit transactions to the bc network.|
 | Acceptance Criteria | |
-|1.| * A PI or an admin of a project logs on the BC Network. In the home page, there needs to be a button that says 'Create a new group for your org'.|
-|2. |* When the user clicks on that button, 2 text fields need to be shown. The 1st asks for the new group Name, and the second asks for a Unique identifier of the group. The group name should be a single word that only takes alphanumeric characters. No special characters or spaces are allowed. If the group name doesn't comply with this, an error message should be shown, and the group won't be created.|
-|3. |* The UUID for the group should also only take alphanumeric characters. No special characters or spaces are allowed. If the group UUID doesn't comply with this, an error message should be shown, and the group won't be created.|
-|4. | * Both the group name and the UUID can't have more than 50 characters. Also, if one of these is missing, an error should be shown stating that both of these are required. |
-|5. |* There is a 'Submit' button that activates once the previous fields are correctly filled. When the user hits submit, a functionality in the chaincode is invoked to start the submission of the transaction for the creation of the new group in the project. |
+|1.| * A PI or an admin of a project logs on the BC Network. On the home page, there needs to be a button that says 'Create a new User for your org'.|
+|2. |* When the Admin clicks on that button, 2 text fields need to be shown. The 1st asks for the new User's institutional email address which will be used as the APIUserID, and the second asks for a Unique identifier of the User. The App should check that the institutional email address is an actual email address. If it isn't, an error message should be shown, and the user won't be created.|
+|3. |* The UUID for the user is randomly created and the second text field is automatically filled with it. That unique Identifier will be then associated with the email address passed as parameters by the admin or PI.|
+|5. |* There is a 'Submit' button that activates once the previous fields are correctly filled. When the admin hits submit, a functionality in the chaincode is invoked to start the submission of the transaction for the creation of the new group in the project. |
 |6. |* The groups are Data structs within the chaincode logic, not identities in the network like peers or orgs.|
 |7. |* The information of the groups is only stored in the PDC of each org, not in the public ledger. For this reason, only members of the Org/Project can create groups in that project. Therefore, the chaincode needs to verify that the peer the user is using to submit this transaction matches the user's organization.|
 |8. |* Only 2 kinds of users can create a group within a Project/Org: Either the members of an already created 'Admins' group or a user who has a special certificate ID.|
