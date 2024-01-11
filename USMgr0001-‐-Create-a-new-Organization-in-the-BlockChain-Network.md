@@ -1,4 +1,4 @@
-| US Identifier | US0001 |
+| US Identifier | USMgr0001 |
 | ------------- | ------------- |
 | Name  | Create a new Organization in the BlockChain Network |
 | Description  | As a Manager of the BlockChain network, I want to create and/or subscribe a new organization to the network, so that it can start getting users on Board who then will submit data to the blockchain through said organization |
