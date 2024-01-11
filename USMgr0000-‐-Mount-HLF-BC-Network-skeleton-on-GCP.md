@@ -4,10 +4,11 @@
 | US Identifier | USMgr0000 |
 | ------------- | ------------- |
 | Name  | Mount HLF BC Network skeleton on GCP or similar cloud provider. |
-| Description  | As a Manager of the BlockChain network, I want to mount a skeleton of an HLF BC Network in a cloud provider, so that later on it is possible for users of said BC to enroll themselves, create Organizations, and submit data.  |
+| Description  | As a Manager of the BlockChain network, I want to mount a skeleton of an HLF Test BC Network in a cloud provider, so that later on it is possible for users of said BC to enroll themselves, create Organizations, and submit data.  |
 | Acceptance Criteria | |
-|1. |* As managers, we will use HLF architecture to mount the Network. |
-|2. |* |
+|1. |* We will use HLF architecture to mount the Network. |
+|2. |* We will use the HLF Test Network implementation and we'll mount it on a VM in GCP. The network will use one Orderer organization with a certain number of peers to be defined, one channel, and no other orgs since these orgs will be subscribed to the network later on in a different story. |
+|3. |* We will use a Fabric CA client component to keep a registry of the identities that will be created in the network, with their respective permission, privileges, and restrictions.|
 
 
 
