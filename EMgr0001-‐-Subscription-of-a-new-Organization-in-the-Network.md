@@ -1,6 +1,3 @@
-
-# Acceptance criteria
-
 | Epic Identifier | EMgr0001 |
 | ------------- | ------------- |
 | Name  | Subscription of a new Organization in the Network |
