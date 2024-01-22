@@ -4,10 +4,11 @@
 | US Identifier | USMgr0001 |
 | ------------- | ------------- |
 | Name  | Create a new Organization in the BlockChain Network |
-| Description  | As a Manager of the BlockChain network, I want to create and/or subscribe a new organization to the network, so that it can start getting users on Board who then will submit data to the blockchain through said organization |
+| Description  | As a Manager of the BlockChain network, I want to subscribe a new organization to the network, so that it can start getting users on Board who then will submit data to the blockchain through said organization |
 | Acceptance Criteria | |
-|1. |* |
-|2. |* |
+|1. |* A user identified as a PI of a new project sends a request to the network manager to create a new organization/Project. This request will have associated an APIUserID, which the managers will use as the identifier of the PI. This APIUserID can simply be an institutional email address of said PI. |
+|2. |* Once the manager receives the request of the PI, the manager creates a transaction in one of the ordering nodes of the orderer org to register a new organization in the network.|
+|3. |* The new org should be added to the unique channel that exists in the network|
 
 
 
