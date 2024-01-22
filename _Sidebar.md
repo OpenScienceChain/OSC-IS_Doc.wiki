@@ -2,4 +2,6 @@
 2. [Network Architecture](wiki/OSC-IS-Network-Architecture)
 3. [Chaincode Structure](Chaincode-Structure)
 4. [Epics](Epics)
+  - [EMgr0000](EMgr0000-‐-Spin-Up-a-HLF-Blochain-Network)
+  - [EMgr001](EMgr0001-‐-Subscription-of-a-new-Organization-in-the-Network)
 5. [User Stories](wiki/User-Stories)
