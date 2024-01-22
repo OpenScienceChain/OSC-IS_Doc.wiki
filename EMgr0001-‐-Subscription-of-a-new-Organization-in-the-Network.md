@@ -3,7 +3,7 @@
 
 | US Identifier | EMgr0001 |
 | ------------- | ------------- |
-| Name  | Create a new Organization in the BlockChain Network |
+| Name  | Subscription of a new Organization in the Network |
 | Description  | As a Manager of the BlockChain network, I want to subscribe a new organization to the network, so that it can start getting users on Board who then will submit data to the blockchain through said organization |
 | Acceptance Criteria | |
 |1. |* A user identified as a PI of a new project sends a request to the network manager to create a new organization/Project. This request will have associated an APIUserID, which the managers will use as the identifier of the PI. This APIUserID can simply be an institutional email address of said PI. |
