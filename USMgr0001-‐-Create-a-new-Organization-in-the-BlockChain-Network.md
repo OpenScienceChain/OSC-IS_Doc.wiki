@@ -1,9 +1,9 @@
 # Acceptance criteria
 
-| US Identifier | USMgr0000 |
+| US Identifier | USMgr0001 |
 | ------------- | ------------- |
-| Name  | Mount HLF BC Network skeleton on GCP or similar cloud provider. |
-| Description  | As a Manager of the BlockChain network, I want to mount a skeleton of an HLF Test BC Network in a cloud provider, so that later on, users of said BC can enroll themselves, create Organizations, and submit data.  |
+| Name  | Create a new Organization in the BlockChain Network |
+| Description  | As a Manager of the BlockChain network, I want to create and/or subscribe a new organization to the network, so that it can start getting users on Board who then will submit data to the blockchain through said organization |
 | Acceptance Criteria | |
 |1. |* A user identified as a PI of a new project sends a request to the network manager to create a new organization/Project. This request will have associated an APIUserID, which the managers will use as the identifier of the PI. This APIUserID can simply be an institutional email address of said PI. |
 |2. |* Once the manager receives the request of the PI, the manager creates a transaction in one of the ordering nodes of the orderer org to register a new organization in the network.|
