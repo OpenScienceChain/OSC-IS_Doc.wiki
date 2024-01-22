@@ -1,3 +1,3 @@
-- [Home](wiki/Home)
-- [User Stories](wiki/User-Stories)
-- [Chaincode Structure](wiki/Chaincode-Structure)
+1. [Home](wiki/Home)
+2. [User Stories](wiki/User-Stories)
+3. [Chaincode Structure](wiki/Chaincode-Structure)
