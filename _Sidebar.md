@@ -1,4 +1,4 @@
-1. [Home](wiki/Home)
+1. [Home](wiki)
 2. [Network Architecture](wiki/OSC-IS-Network-Architecture)
 3. [Chaincode Structure](Chaincode-Structure)
 4. [Epics](Epics)
