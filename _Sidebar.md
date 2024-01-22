@@ -1,4 +1,4 @@
-1. [Home](wiki)
+1. [Home](https://github.com/OpenScienceChain/OSC-IS_Doc/wiki)
 2. [Network Architecture](wiki/OSC-IS-Network-Architecture)
 3. [Chaincode Structure](Chaincode-Structure)
 4. [Epics](Epics)
