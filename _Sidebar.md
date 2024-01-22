@@ -1,5 +1,5 @@
 1. [Home](wiki/Home)
 2. [Network Architecture](wiki/OSC-IS-Network-Architecture)
 3. [Chaincode Structure](Chaincode-Structure)
-3. [User Stories](wiki/User-Stories)
-4. [Chaincode Structure](wiki/Chaincode-Structure)
+4. [Epics](Epics)
+5. [User Stories](wiki/User-Stories)
