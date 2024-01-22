@@ -5,3 +5,5 @@
    - [EMgr0000](EMgr0000-‐-Spin-Up-a-HLF-Blochain-Network)
    - [EMgr0001](EMgr0001-‐-Subscription-of-a-new-Organization-in-the-Network)
 5. [User Stories](wiki/User-Stories)
+   - [USMgr0000](USMgr0000-‐-Mount-HLF-BC-Network-skeleton-on-GCP)
+   - [USMgr0001](USMgr0001)
