@@ -3,6 +3,6 @@
 This wiki hosts the documentation for the OSC-IS project. 
 
 
-[[_TOC_]]
 
-# OSC IS Network Architecture
+
+# [OSC IS Network Architecture](https://github.com/OpenScienceChain/OSC-IS_Doc/wiki/OSC-IS-Network-Architecture)
