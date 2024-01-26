@@ -16,8 +16,7 @@
 |9. |* When the Org is created, each of the peers of said org will need to have a connection to an API instance for communications with users of the network. Through this API instance, users will be able to interact with the peers and submit transactions and invocations to the channel. |
 |10. | * Peers of the new org can't be exposed to the Internet, except through the API instance mentioned in the previous criteria. |
 |11. |* The API needs to be logically and securely connected to the peers of the new org so that requests of users can be seamlessly converted to transactions or invocations of the chaincode.|
-|12.| * The new organization needs to be created with 2 new groups: 'Admin' and 'Users'. These groups will be handled as artifacts that belong to the new org. These artifacts will be stored in the new Org's private collection (PDC). |
-|13. |* The managers then generate 3 tokens for the PI. These are IAM Token, Write Token, and Read-Only Token. These Tokens are generated through the chaincode as 3 random strings. |
+|12. |* The managers then generate 3 tokens for the PI. These are IAM Token, Write Token, and Read-Only Token. These Tokens are generated through the chaincode as 3 random strings. |
 
 # Assessment (INVEST)
 | CRITERIA | REVIEW |
