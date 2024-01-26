@@ -1,9 +1,9 @@
 # Acceptance criteria
 
-| US Identifier | USMgr0001 |
+| US Identifier | USAdmin0001 |
 | ------------- | ------------- |
-| Name  | Create a new Organization in the BlockChain Network |
-| Description  | As a Manager of the BlockChain network, I want to create and/or subscribe a new organization to the network, so that it can start getting users on Board who then will submit data to the blockchain through said organization |
+| Name  | Create a new Group in an Organization |
+| Description  | As a PI or an Admin of an Org, I want to create a group within my org so that I can manage the identities of the users of my organization and keep control of what they submit.|
 | Acceptance Criteria | |
 |1. |* A user identified as a PI of a new project sends a request to the network manager to create a new organization/Project. This person can contact the managers through email or any other official channel. |
 |2.| The managers need to verify the identity of the PI so that they trust this person.|
