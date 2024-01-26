@@ -22,9 +22,9 @@
 # Assessment (INVEST)
 | CRITERIA | REVIEW |
 | ------------- | ------------- |
-| Independent  | The story is not independent since it relies on the existence of a network to be able to create and subscribe to an org in said Network. Since the Network doesn't exist yet, this Story can't be implemented. |
-| Negotiable | There is plenty to negotiate/define in the development of this story. |
+| Independent  | The story is not independent since it relies on the existence of a network to be able to create and subscribe to an org in said Network. This Story also depends on the 'Create Group' Story to be complete. Since the Network doesn't exist yet, this Story can't be implemented. |
+| Negotiable | The story is negotiable |
 | Valuable | The story is not only valuable but critical, to bring value to the end Users of the network.|
-| Estimable | Estimation of the story will need the rest of the team's assessment. The story is too big to be properly estimated. |
-| Small | The story is too big since it involves many steps and processes. The story can be better tackled if splitted temptatively like this: 1) Subscription of a new Organization in the Network. 2) Creation of a new group in an org. 3) Enrollment of new org in the network's channel. 4) Installation of Chaincode in new Org's peers. 5) Creation of an API instance to communicate new org's peers with end users. 6) Enrollment of a user as an Admin in an Org.|
-| Testable | The acceptance criteria don't establish specific enough conditions that determine where tests may be appropriately applied because the story is to big. |
+| Estimable | Estimation of the story will need the rest of the team's assessment. |
+| Small | The story is small and can be handled on time.|
+| Testable | The acceptance criteria establish specific conditions that determine where tests may be appropriately applied.|
