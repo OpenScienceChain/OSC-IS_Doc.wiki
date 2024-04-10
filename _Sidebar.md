@@ -7,7 +7,7 @@
 5. [User Stories](wiki/User-Stories)
    - [USMgr0000](USMgr0000-‐-Mount-HLF-BC-Network-skeleton-on-GCP)
    - [USMgr0001](USMgr0001-‐-Create-a-new-Organization-in-the-BlockChain-Network) 
-   - [USUsr0001] (https://github.com/OpenScienceChain/OSC-IS_Doc/wiki/USUsr0001-%E2%80%90--List-Schema-by-Project-ID)
+   - [USUsr0001](https://github.com/OpenScienceChain/OSC-IS_Doc/wiki/USUsr0001-%E2%80%90--List-Schema-by-Project-ID)
 
 
 
