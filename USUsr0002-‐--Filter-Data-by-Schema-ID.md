@@ -18,7 +18,7 @@
 | ------------- | ------------- |
 | Independent  | Story is independent enough.|
 | Negotiable | The story is negotiable.|
-| Valuable | The story is valuable for the user because it helps them obtain critical information about schema history.|
+| Valuable | The story is valuable for the user because it helps them obtain critical information about Artifacts history.|
 | Estimable | Estimation of the story will need the rest of the team's assessment. |
 | Small | The story is small and can be handled on time.|
 | Testable | The acceptance criteria establish specific conditions that determine where tests may be appropriately applied.|
