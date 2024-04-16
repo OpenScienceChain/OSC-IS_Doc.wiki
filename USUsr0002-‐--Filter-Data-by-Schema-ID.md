@@ -1,3 +1,5 @@
+# Note on April 16/2024
+This US won't be implemented since we don't expect users to be able to read Schema IDs. Instead, they should be able to read Schema Names. Then, we're implementing a different story with the usage of schema name instead. 
 # Acceptance criteria
 
 | US Identifier | USUsr0002 |
