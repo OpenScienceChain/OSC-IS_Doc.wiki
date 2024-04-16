@@ -2,12 +2,13 @@
 
 | US Identifier | USUsr0001 |
 | ------------- | ------------- |
-| Name  | List Schema by Project ID |
-| Description  | As an user (PI or User) of the BC network, I want to list all the Schemas associated to the project I belong to, so that I can later check them out. |
+| Name  | List Schema Names by Org and Group Name |
+| Description  | As an user (PI or not) of the BC network, I want to list all the Schemas names associated to the group I belong to, so that I can later check them out. |
 | Acceptance Criteria | |
-|1. |* The user gets authenticated to the network, under an specific Project Id.|
-|2. |* The user sends out an invocation through the Org's API, to list all the Schemas IDs created for their specific project.|
-|3. |* The user doesn't have to provide the project Id associated to the project he/she belongs to. The project ID is obtained through the API.|
+|1. |* The user gets authenticated to the network, under an specific org.|
+|2. |* The user sends out an invocation through the Org's API, to list all the Schemas Names created for their specific Org.|
+|3. |* The user has to provide a group name, a page size number, and a bookmark name.|
+|4. |* The group name can be empty. If it is, list all the schema names submitted on behalf of the org, and the group from where it was submitted.|
 |4. |* The user gets a list of Schemas IDs in a JSON format.|
 |5. |* If there a non Schemas submitted yet, they user gets a message stating that.|
 
