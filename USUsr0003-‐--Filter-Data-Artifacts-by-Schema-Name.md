@@ -13,6 +13,7 @@
 |6. |* If the user is part of only one group, then continue.|
 |7. |* If the user is part of more than one group, show message: "the user is part of more than one group. Please provide a single valid group Name"|
 |8. |* If the user is part of no group, show: "the user is not part of any group. We can't retrieve any artifacts"|
+|9. |* It the user provided a non empty group name, the app should check if that user belongs to that group. If the user does, continue. if noit, show: "the user is not part of group_name_given. Please provide either an empty or a valid group Name"|
 |9. |* The app retrieves the artifact ids associated to the org of the user, the group name, and the schema name. If no artifacts are found, show: "no artifacts found for the given schemaName"|
 
 # Assessment (INVEST)
