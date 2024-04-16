@@ -9,6 +9,7 @@
    - [USMgr0001](USMgr0001-‐-Create-a-new-Organization-in-the-BlockChain-Network) 
    - [USUsr0001](https://github.com/OpenScienceChain/OSC-IS_Doc/wiki/USUsr0001-%E2%80%90--List-Schema-by-Project-ID)
    - [USUsr0002](https://github.com/OpenScienceChain/OSC-IS_Doc/wiki/USUsr0002-%E2%80%90--Filter-Data-by-Schema-ID)
+   - [USUsr0003](https://github.com/OpenScienceChain/OSC-IS_Doc/wiki/USUsr0003-%E2%80%90--Filter-Data-Artifacts-by-Schema-Name)
 
 
 
